@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffe6ea;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+.buttons {
+  margin-top: 20px;
+  position: relative;
+}
+
+button {
+  font-size: 18px;
+  padding: 10px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.yes-button {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.no-button {
+  background-color: #cccccc;
+  position: absolute;
+}
+
+.floating-img {
+  position: absolute;
+  width: 150px;
+  opacity: 0.9;
+  pointer-events: none; /* do not block buttons */
+}
+
+/* Positions */
+.floating-img {
+  position: absolute;
+  width: 120px;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+/* LEFT SIDE (3 images) */
+.img1 { top: 15%; left: 3%; }
+.img2 { top: 40%; left: 3%; }
+.img3 { top: 65%; left: 3%; }
+
+/* RIGHT SIDE (3 images) */
+.img4 { top: 15%; right: 3%; }
+.img5 { top: 40%; right: 3%; }
+.img6 { top: 65%; right: 3%; }
+
+/* TOP (1 image) */
+.img7 {
+  top: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* BOTTOM (1 image) */
+.img8 {
+  bottom: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}

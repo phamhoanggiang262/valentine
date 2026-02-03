@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title> Our Valentine ?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating cute images -->
+<img class="floating-img img1" src="cute1.jpg">
+<img class="floating-img img2" src="cute2.jpg">
+<img class="floating-img img3" src="cute3.jpg">
+<img class="floating-img img4" src="cute4.jpg">
+<img class="floating-img img5" src="cute5.jpg">
+<img class="floating-img img6" src="cute6.jpg">
+<img class="floating-img img7" src="cute7.jpg">
+<img class="floating-img img8" src="cute8.jpg">
+
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop>
+    <source src="Moavii - Tides & Smiles (freetouse.com).mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h2>Chunny Boo, will you go on a date with me on Valentine’s Day? 💖</h2>
+
+    <div class="buttons">
+      <button class="yes-button" onclick="handleYesClick()">Yes</button>
+
+      <button class="no-button"
+        onclick="handleNoClick()"
+        onmouseenter="delayedMoveNoButton()">
+      No
+      </button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

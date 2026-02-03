@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>YAY!</title>
+</head>
+
+<body style="text-align:center; background:#ffe6ea; font-family:Arial; margin:0;">
+
+  <!-- Background music -->
+  <audio autoplay loop>
+    <source src="Angel Baby.mp3" type="audio/mpeg">
+  </audio>
+
+  <div style="padding-top: 40px;">
+    <h1>YAYYYYYYYYYYYYYYYYYY 💖</h1>
+    <h2>It’s a dateeeeeeeeee 😍</h2>
+    <p>Happy Valentine’s Day 💌</p>
+  </div>
+
+  <!-- Bottom image row -->
+  <div class="bottom-image-row">
+    <img src="cute1.jpg
+">
+    <img src="cute2.jpg
+">
+    <img src="cute3.jpg
+">
+    <img src="cute4.jpg
+">
+    <img src="cute5.jpg
+">
+    <img src="cute6.jpg
+">
+    <img src="cute7.jpg
+">
+    <img src="cute8.jpg
+">
+    <img src="cute9.jpg
+">
+  </div>
+
+</body>
+
+<script>
+  for (let i = 0; i < 40; i++) {
+    const heart = document.createElement("div");
+    heart.innerText = "💖";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "-20px";
+    heart.style.fontSize = "24px";
+    heart.style.animation = "fall 3s linear";
+    document.body.appendChild(heart);
+  }
+</script>
+
+
+</html>
